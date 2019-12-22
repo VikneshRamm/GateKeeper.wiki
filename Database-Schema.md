@@ -68,6 +68,10 @@ Tables Required for this application and columns in each table
 * State
 * Country
 
+## Location Type
+* PK
+* Location Type
+
 
 ## Questions
 1. City, State, Country - Should they be handled in front end or in the database? Should we save all this information in the database as separate ids or just save the text? Should we create separate tables for them?
