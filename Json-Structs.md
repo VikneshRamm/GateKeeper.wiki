@@ -1,19 +1,13 @@
-# Shipping Ninja Form to Node
-* Engineer Name - string
-* Date created - Date
-* From Address - 'string'
-* To Name- string
-* To Address - String
-Array of 
-* Device UID- Numeric
-* Device Name - Array of strings
+# API Data structs
+## Data from Shipment form to Server
+### Data	Required	Table
+From (addressID)	Yes	ShipmentDetails
+To (addressID)	Yes	ShipmentDetails
+CustomerID (How to get it?)	Yes	ShipmentDetails
+SenderID	Yes	ShipmentDetails
+GatePassIDs	No	ShipmentDetails(NeedToAdd)
+Device IDs	Yes	ShipmentDetails(NeedToAdd)
+ShipmentMode (What is this?)	No	ShipmentDetails
+		
 
-# Data returned on request for shipping details
-## From Node to angular
-Array of
-* Shipping Id - Number
-* Engineer Name - String
-* Date created - Date
-* From - string
-* To -string
-* Status - List value
+
